@@ -71,8 +71,3 @@ streamlit run app/app.py
 ```
 
 This will open a new tab in your web browser with the Green Navigator application. You can then enter start and end addresses to find the shortest and greenest routes.
-
-## Next Steps
-
-1.  **Data Processing**: A script will be created to automate the download and processing of all necessary data (boundaries, road networks, AQI, NDVI).
-2.  **Application**: A user interface (CLI or web app) will be built to allow users to input start and end locations and visualize the greenest route.
