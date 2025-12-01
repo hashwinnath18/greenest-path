@@ -13,13 +13,14 @@ Follow these steps to set up your local development environment.
 ### 1. Create a Virtual Environment
 
 It is highly recommended to use a Python virtual environment to manage project dependencies.
+Run these commands in CMD
 
 ```bash
 # Create the virtual environment
-python3 -m venv venv
+python -m venv venv
 
 # Activate the environment
-source venv/bin/activate
+.\venv\Scripts\activate.bat
 ```
 
 ### 2. Install Dependencies
