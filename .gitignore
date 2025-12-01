@@ -1,0 +1,48 @@
+# Git ignore for Greenest Path Bengaluru project
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+*.pyd
+*.pyo
+*.egg-info/
+.pytest_cache/
+
+# Distributions and packaging
+.Python
+build/
+dist/
+venv/
+env/
+
+# Editors and IDEs
+.idea/
+.vscode/
+*.swp
+
+# OS generated files
+.DS_Store
+.Trashes
+Thumbs.db
+
+# Jupyter Notebook files
+.ipynb_checkpoints/
+cache/
+
+# Temporary files
+*.tmp
+*.log
+.coverage
+.tox/
+.mypy_cache/
+
+# Streamlit specific
+.streamlit/
+
+# Ignore large data files
+data/raw/
+data/processed/*.tif
+data/processed/*.csv
+data/processed/*.geojson
+data/processed/*.graphml
+notebooks/data/processed/*.graphml
